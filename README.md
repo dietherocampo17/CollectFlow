@@ -1,4 +1,4 @@
-# CollectFlow — Intelligent Collection Operations & Recovery Management Platform
+# CollectFlow — Intelligent Collection Operations and Recovery Management Platform
 
 **Author:** Diether F. Ocampo  
 **Course:** Advanced Software Engineering — Semester Project  

@@ -1,6 +1,7 @@
 .env
+.env.*
+!.env.example
 phase3/.env
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 .DS_Store
