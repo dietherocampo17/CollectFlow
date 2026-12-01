@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CollectFlow Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">C</span>
+          <div>
+            <h2>CollectFlow</h2>
+            <small>Recovery Ops</small>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a class="nav-item active" href="#">Dashboard</a>
+          <a class="nav-item" href="#">Accounts</a>
+          <a class="nav-item" href="#">Queues</a>
+          <a class="nav-item" href="#">Promises</a>
+          <a class="nav-item" href="#">Reports</a>
+          <a class="nav-item" href="#">Clients</a>
+        </nav>
+
+        <div class="sidebar-card">
+          <p class="label">Risk Watch</p>
+          <h3>23 accounts</h3>
+          <span class="status danger">High priority</span>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Operations Dashboard</p>
+            <h1>Collection Performance Overview</h1>
+          </div>
+          <div class="user-badge">
+            <span>Supervisor</span>
+            <strong>Juan Dela Cruz</strong>
+          </div>
+        </header>
+
+        <section class="stats-grid" id="statsGrid"></section>
+
+        <section class="content-grid">
+          <div class="panel span-2">
+            <div class="panel-header">
+              <h3>Collector Work Queue</h3>
+              <button>View all</button>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Account</th>
+                  <th>Client</th>
+                  <th>Collector</th>
+                  <th>Age</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="queueTable"></tbody>
+            </table>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Promises to Pay</h3>
+              <button>Refresh</button>
+            </div>
+            <div id="promisesList" class="mini-list"></div>
+          </div>
+        </section>
+
+        <section class="bottom-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Recent Activity</h3>
+            </div>
+            <ul id="activityList" class="timeline"></ul>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Portfolio Snapshot</h3>
+            </div>
+            <div class="chart-box">
+              <div class="bar-group">
+                <span style="height: 72%"></span>
+                <span style="height: 55%"></span>
+                <span style="height: 88%"></span>
+                <span style="height: 64%"></span>
+                <span style="height: 93%"></span>
+                <span style="height: 78%"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

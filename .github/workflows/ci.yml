@@ -1,0 +1,51 @@
+name: CollectFlow CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: python3 -m pip install -r phase3/requirements.txt
+
+      - name: Compile-check Python modules
+        run: python3 -m py_compile phase3/logic.py phase3/server.py phase3/migrate_sqlite_to_mysql.py
+
+      - name: Run Python unit and HTTP auth tests
+        working-directory: phase3
+        run: python3 -m unittest test_logic.py test_server.py
+
+  docker-build:
+    runs-on: ubuntu-latest
+    needs: python-tests
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate Docker Compose configuration
+        working-directory: phase3
+        env:
+          MYSQL_DATABASE: collectflow_ci
+          MYSQL_USER: collectflow_ci
+          MYSQL_PASSWORD: ci_password_placeholder
+          MYSQL_ROOT_PASSWORD: ci_root_placeholder
+          COLLECTFLOW_ADMIN_USERNAME: admin
+          COLLECTFLOW_ADMIN_PASSWORD: ci_admin_placeholder
+        run: docker compose config -q
+
+      - name: Build CollectFlow Docker image
+        working-directory: phase3
+        run: docker build -t collectflow:ci .

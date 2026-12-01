@@ -1,0 +1,623 @@
+PROJECT PROPOSAL
+
+CollectFlow
+An Intelligent Collection Operations and Recovery Management
+Platform for Multi-Client Collection Agencies
+
+Advanced Software Engineering
+Phase 1: Project Proposal
+September 2026
+
+Prepared by: Diether F. Ocampo
+
+CollectFlow · Project Proposal
+
+Contents
+1. Project Overview
+2. Problem Statement
+3. Proposed Solution
+4. Project Objectives
+5. Target Users and Role-Based Access
+6. Core System Modules
+7. Promise-to-Pay Management
+8. Collection Activity Timeline
+9. Collection Analytics
+10. AI-Assisted Documentation
+11. Collection Strategy Simulator
+12. System Workflow
+13. Proposed System Architecture
+14. Design Patterns
+15. Security
+16. Testing Strategy
+17. DevOps and CI/CD
+18. Technology Stack
+19. Development Methodology
+20. Project Innovation
+21. Expected Output
+22. Expected Benefits
+23. Conclusion
+
+Page 2
+
+CollectFlow · Project Proposal
+
+1. Project Overview
+CollectFlow is a web-based enterprise collection management platform for collection agencies that
+manage multiple client portfolios.
+The system centralizes the management of collection accounts, collector assignments, collection
+activities, promises-to-pay, payment monitoring, client portfolios, reporting and audit records.
+Unlike a basic debt collection database, CollectFlow provides an intelligent collection workflow that
+organizes collector workloads, monitors account activity, identifies overdue promises-to-pay and gives
+management operational analytics. It also includes an AI-assisted documentation feature and a
+Collection Strategy Simulator, which lets administrators and supervisors evaluate different
+account-prioritization strategies using historical or sample data before applying them operationally.
+
+2. Problem Statement
+Collection agencies may handle thousands of accounts that belong to different clients. Managing them
+requires coordination between clients, supervisors, collectors and management. When collection
+information is spread across spreadsheets, separate applications, manual records or disconnected
+workflows, several operational problems occur:
+•​ Difficulty tracking large numbers of collection accounts
+•​ Difficulty assigning and monitoring collector workloads
+•​ Inconsistent recording of collection activities
+•​ Difficulty monitoring promises-to-pay
+•​ Delayed identification of broken promises
+•​ Limited visibility into collection portfolio performance
+•​ Difficulty maintaining a complete account activity history
+•​ Difficulty generating consolidated management reports
+CollectFlow addresses these problems with a centralized platform for collection operations and recovery
+management.
+
+3. Proposed Solution
+CollectFlow provides one system in which a collection agency can manage the complete lifecycle of a
+collection account. The system will allow users to:
+1.​ Manage client portfolios
+2.​ Import and manage collection accounts
+3.​ Assign accounts to collectors
+4.​ Record collection activities
+5.​ Create and monitor promises-to-pay
+Page 3
+
+CollectFlow · Project Proposal
+
+6.​ Track payments and account status
+7.​ Generate follow-up tasks
+8.​ Monitor collector workloads
+9.​ Generate collection analytics
+10.​Maintain audit trails
+11.​Use AI-assisted activity documentation
+12.​Simulate different collection prioritization strategies
+
+4. Project Objectives
+4.1 General Objective
+To design and develop an intelligent collection operations and recovery management platform that
+centralizes collection activities and provides analytical tools for managing multi-client collection
+portfolios.
+
+4.2 Specific Objectives
+•​ Develop centralized collection account management.
+•​ Provide role-based access for administrators, supervisors, collectors and clients.
+•​ Automate collector account assignment and task management.
+•​ Provide structured recording of collection activities.
+•​ Monitor promises-to-pay and identify overdue commitments.
+•​ Provide dashboards and reports for collection operations.
+•​ Maintain a complete audit trail of important system activities.
+•​ Implement AI-assisted summarization of collection interaction notes.
+•​ Develop a collection strategy simulation feature for evaluating account-prioritization approaches.
+•​ Implement automated notifications and follow-up tasks.
+
+5. Target Users and Role-Based Access
+CollectFlow serves five user roles. Role-based access control (RBAC) ensures that each role sees and
+changes only what it needs.
+Role
+
+Manages / can do
+
+Access scope
+
+System
+Administrator
+
+Users, roles, system configuration,
+clients, access permissions
+
+Users, roles, clients, system
+configuration
+
+Collection
+Supervisor
+
+Collector teams, account assignments,
+collection queues, performance reports,
+escalations
+
+Collector team, accounts, reports,
+escalations
+
+Page 4
+
+CollectFlow · Project Proposal
+
+Role
+
+Manages / can do
+
+Access scope
+
+Collector
+
+Assigned accounts, customer
+interactions, collection activities,
+promises-to-pay, follow-up tasks
+
+Assigned accounts, activities, PTP,
+follow-ups
+
+Client
+
+View their collection portfolio, monitor
+account status, view collection reports,
+monitor recovery activity
+
+Own portfolio and reports only
+
+Management
+
+View organizational dashboards, analyze
+portfolio performance, review collection
+trends and strategy simulations
+
+Analytics and reports
+
+6. Core System Modules
+6.1 Client Management
+Allows the agency to manage the different organizations whose accounts it handles, such as a lending
+company, a finance company, a telecommunications company and a retail company. Each client’s data is
+kept logically separate.
+
+6.2 Collection Account Management
+Stores and manages collection account information. An example account record:
+Account Number
+
+ACC-2026-001245
+
+Client
+
+ABC Finance
+
+Outstanding Balance
+
+₱85,000
+
+Days Past Due
+
+74
+
+Aging
+
+61–90 days
+
+Collector
+
+Juan Dela Cruz
+
+Status
+
+Active
+
+6.3 Collector Work Queue
+Each collector receives a centralized work queue so they can focus on assigned activities instead of
+searching through large account lists. Example of a daily queue:
+High Priority
+
+12
+
+Follow-ups
+
+18
+
+Page 5
+
+CollectFlow · Project Proposal
+
+PTP Due
+
+7
+
+Overdue PTP
+
+4
+
+Total
+
+41
+
+7. Promise-to-Pay Management
+Collectors record customer payment commitments (promises-to-pay, or PTP). Each promise stores the
+amount, promise date, payment method and status. For example: ₱10,000, promised for September 25,
+by bank transfer, status Active.
+The system monitors every promise through the following statuses: Upcoming → Due → Fulfilled or
+Broken. When a promise becomes overdue, the system automatically creates a follow-up task for the
+collector.
+
+8. Collection Activity Timeline
+Each account has a centralized activity history that records every interaction in order, giving supervisors
+and collectors a complete view of the account. An example timeline:
+Date
+
+Event
+
+September 15
+
+SMS notification sent
+
+September 16
+
+Phone call recorded
+
+September 18
+
+Promise-to-Pay created
+
+September 25
+
+Payment not received
+
+September 26
+
+Follow-up task generated
+
+9. Collection Analytics
+Dashboards give management and supervisors an operational view of the portfolio. An illustrative
+dashboard would show total accounts (25,400), outstanding balance (₱125M), amount collected this
+month (₱18M), active PTP (3,240) and broken PTP (540). These figures are sample values for design
+purposes.
+Planned reports include:
+•​ Accounts by aging bucket
+•​ Outstanding balance
+•​ Collection activity
+
+Page 6
+
+CollectFlow · Project Proposal
+
+•​ Promise-to-pay status
+•​ Payment recovery
+•​ Collector workload
+•​ Client portfolio performance
+
+10. AI-Assisted Documentation
+The system includes an AI-assisted feature that converts a collector’s interaction notes into a structured
+summary.
+Collector input
+
+“Customer said that they cannot pay the full amount this month and
+requested to make a partial payment next month.”
+
+AI-generated draft
+
+Interaction Summary: The customer indicated inability to pay the full
+outstanding balance immediately.
+Requested arrangement: partial payment next month.
+Follow-up: review the requested payment arrangement according to
+company policy.
+
+The collector must review and confirm the generated summary before it becomes part of the official
+record. The AI assists documentation rather than autonomously making decisions about customers.
+
+11. Collection Strategy Simulator
+The simulator is one of the project’s major advanced features. Supervisors can simulate different
+account-prioritization strategies using historical or sample data and see how each strategy changes the
+workload and account queue.
+Strategy
+
+Prioritizes
+
+Accounts affected
+(sample)
+
+Estimated
+workload
+
+Strategy A
+
+Accounts with upcoming
+promises-to-pay
+
+1,240
+
+High
+
+Strategy B
+
+Accounts with high outstanding
+balances
+
+870
+
+Medium
+
+The simulator is intended as a decision-support and workload-analysis tool, not as a guarantee of future
+collection results.
+
+12. System Workflow
+The end-to-end workflow of the system is:
+
+Page 7
+
+CollectFlow · Project Proposal
+
+1.​ Client portfolio is set up
+2.​ Accounts are imported
+3.​ Accounts are validated
+4.​ Accounts are assigned to collectors
+5.​ Collector work queue is generated
+6.​ Collector performs collection activity
+7.​ Customer responds
+8.​ Promise-to-pay is recorded
+9.​ Payment is monitored
+10.​If payment is made, the account is updated and results feed into reports; if not, a follow-up task is
+generated
+
+13. Proposed System Architecture
+The system uses a modular layered architecture.
+Layer
+
+Description
+
+Frontend
+
+React / Next.js web application
+
+API
+
+REST API between frontend and backend
+
+Backend (FastAPI)
+
+Account Service, Collection Service, PTP Service, Reporting Service, Simulation
+Engine, Authentication / RBAC
+
+Database
+
+PostgreSQL
+
+Additional services
+
+AI Service, Notification Service, Audit Logging, Background Scheduler
+
+14. Design Patterns
+The project demonstrates the following software engineering design patterns.
+
+14.1 Repository Pattern
+Separates database operations from business logic through the layers Controller → Service →
+Repository → Database.
+
+14.2 Strategy Pattern
+Used for interchangeable collection-prioritization strategies. A common CollectionStrategy interface is
+implemented by PTPPriorityStrategy, BalancePriorityStrategy and AgingPriorityStrategy.
+
+Page 8
+
+CollectFlow · Project Proposal
+
+14.3 Observer Pattern
+Used when important events occur. When a PTP status changes, the system notifies observers that send
+a notification, create a follow-up task, write an audit log entry and update the dashboard.
+
+15. Security
+Because the system handles sensitive customer and financial information, security is part of the design.
+Planned security features:
+•​ Authentication
+•​ Role-based access control
+•​ Password hashing
+•​ Session management
+•​ API authorization
+•​ Audit logging
+•​ Secure file handling
+•​ Database access controls
+•​ Data encryption where appropriate
+
+16. Testing Strategy
+The system will be tested at three levels, and a report will be produced for each.
+Level
+
+Scope
+
+Examples
+
+Unit testing
+
+Individual services and
+functions
+
+test_create_ptp(), test_calculate_aging(),
+test_assign_account(), test_calculate_priority()
+
+Integration testing
+
+Interaction between API,
+business logic and database
+
+API → business logic → database flows
+
+System testing
+
+Complete workflows
+
+Account creation → assignment → collection
+activity → PTP → payment → account update
+
+17. DevOps and CI/CD
+The application will use a continuous integration and delivery pipeline: developer Git push → GitHub →
+CI pipeline → automated tests → Docker image build → deployment.
+Docker containers will include the frontend, backend, PostgreSQL, Redis and a background worker.
+
+Page 9
+
+CollectFlow · Project Proposal
+
+18. Technology Stack
+Component
+
+Technology
+
+Frontend
+
+React / Next.js
+
+Backend
+
+FastAPI
+
+Database
+
+PostgreSQL
+
+Cache / queue
+
+Redis
+
+AI
+
+LLM API
+
+Authentication
+
+JWT + RBAC
+
+Containerization
+
+Docker
+
+CI/CD
+
+GitHub Actions
+
+Version control
+
+Git / GitHub
+
+Deployment
+
+Cloud VM / container platform
+
+19. Development Methodology
+The project follows an Agile/Scrum-inspired approach. The proposal and SRS come first, followed by
+system design and an initial prototype, development and testing, and finally deployment and quality
+assurance.
+Sprint
+
+Focus
+
+Sprint 1
+
+Requirements and SRS (current phase: project proposal)
+
+Sprint 2
+
+System architecture and database design
+
+Sprint 3
+
+Authentication and user management
+
+Sprint 4
+
+Account and client management
+
+Sprint 5
+
+Collection activities and PTP
+
+Sprint 6
+
+Dashboard and analytics
+
+Sprint 7
+
+AI and strategy simulator
+
+Sprint 8
+
+Testing, deployment and documentation
+
+20. Project Innovation
+CollectFlow differs from a conventional collection management system through the combination of:
+Page 10
+
+CollectFlow · Project Proposal
+
+1.​ Intelligent collection queue: accounts are organized using configurable prioritization strategies.
+2.​ AI-assisted documentation: AI helps collectors turn interaction notes into structured summaries.
+3.​ Collection Strategy Simulator: management can test prioritization strategies against historical or
+sample data before adopting them.
+4.​ Multi-client architecture: multiple client portfolios are supported while keeping their data logically
+separate.
+5.​ Audit-first design: important collection activities and changes are recorded for traceability.
+
+21. Expected Output
+Software
+•​ Working web application
+•​ Collection management
+•​ Client portfolio management
+•​ Collector dashboard
+•​ PTP monitoring
+•​ Analytics
+•​ AI-assisted documentation
+•​ Strategy simulator
+•​ Authentication and RBAC
+
+Documentation
+•​ Software Requirements Specification
+•​ System architecture
+•​ UML diagrams
+•​ Database design
+•​ Agile/Scrum artifacts
+•​ Testing documentation
+•​ Deployment documentation
+•​ User documentation
+
+22. Expected Benefits
+Stakeholder
+
+Benefits
+
+Collection agents
+
+Centralized account information, organized collection queues, easier activity
+recording, automated follow-ups
+
+Page 11
+
+CollectFlow · Project Proposal
+
+Stakeholder
+
+Benefits
+
+Supervisors
+
+Better visibility of collector workloads, PTP monitoring, portfolio analytics,
+collection strategy analysis
+
+Clients
+
+Visibility into their accounts, collection progress reports, portfolio monitoring
+
+Management
+
+Consolidated operational information, analytics, auditability, data-driven
+operational planning
+
+23. Conclusion
+CollectFlow aims to provide a centralized and intelligent platform for managing collection-agency
+operations. Rather than functioning only as a database of customer accounts, it combines collection
+workflow management, promise-to-pay monitoring, analytics, AI-assisted documentation, multi-client
+portfolio management, audit logging and collection strategy simulation.
+The project demonstrates advanced software engineering through its architecture, design patterns,
+security model, automated testing, DevOps practices and integration of emerging AI technology.
+
+Page 12
+
+

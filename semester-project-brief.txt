@@ -1,0 +1,299 @@
+bjbj
+Semester Project 
+ Advanced Software Engineering
+1. Project Overview
+Design, develop, and document a full-stack software system that applies advanced software engineering principles, methodologies, and tools. The project must simulate a real-world enterprise-level application with emphasis on:
+Software Architecture & Design Patterns
+Agile/DevOps Practices
+Testing & Quality Assurance
+Documentation & Project Management
+Emerging Trends (AI, Cloud, Security, or Blockchain 
+ optional but encouraged)
+2. Deliverables
+A. Documentation
+Software Requirements Specification (SRS) 
+ Functional & Non-functional requirements.
+System Design 
+ UML diagrams, architecture diagrams, data flow, and system decomposition.
+Project Management Artifacts 
+ Agile/Scrum backlog, sprint reports, or Gantt chart (if Waterfall/Hybrid).
+Software Quality Plan 
+ Testing strategy, CI/CD pipeline plan, code review guidelines.
+B. Implementation
+Working Prototype / Application (Web, Mobile, or Enterprise App).
+C. Testing & Quality Assurance
+Unit, Integration, and System Testing reports.
+D. Deployment
+E. Final Presentation & Defense
+Live System Demo (with working features).
+Technical Defense (design decisions, architecture, trade-offs, testing results).
+3. Suggested Project Domains
+Healthcare Systems (e.g., Telemedicine, EHR with security focus)
+Smart Campus / University Portal (e.g., student services, e-learning, enrollment)
+AI-Powered Recommender System (e.g., e-learning, e-commerce)
+Blockchain-based Document/Identity Verification
+Enterprise Resource Planning (ERP) Lite (finance, HR, inventory modules)
+Agile Project Management Tool with Predictive Analytics
+Agriculture
+4. Grading / Evaluation Criteria
+Component
+Percentage
+Requirements & Documentation
+20%
+System Architecture & Design Patterns
+20%
+Implementation & Functionality
+25%
+Testing & Quality Assurance
+15%
+Deployment & DevOps
+10%
+Final Presentation & Defense
+10%
+5. Timeline with Deliverables
+Weeks 1
+3: Project Proposal + SRS    - September 21, 2026
+Weeks 4
+6: System Design + Initial Prototype 
+ October 5, 2026
+Weeks 7
+10: Development & Testing - October 19, 2026
+Weeks 11
+13: Deployment + QA Reports 
+ November 9, 2026
+Weeks 14
+16: Final Presentation/Submission
+ November 16, 2026
+nYnYnnYYnYnYnYnYnnY
+nnnY
+h4|
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4tH	4
+nH	4tH	4
+h4|
+h4|
+nH	4ph
+tH	42
+h4|
+h4|
+KH$
+nH	4tH	4
+hSa
+KH$
+nH	4tH	4
+nH	4tH	4"
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4ph
+tH	4(
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4tH	45l
+llllWlWWWWlWWWWllWWWWlWWW(
+h4|
+nH	4tH	4
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4ph
+tH	4(
+h4|
+nH	4tH	4
+nH	4tH	4
+h4|
+nH	4tH	4
+h4|
+hvm
+nH	4tH	4
+hvm
+nH	4tH	4"
+kdr
+kdP
+nH	4ph
+tH	4"
+nH	4tH	4
+h4|
+h4|
+nH	4tH	4
+nH	4ph
+tH	47
+h4|
+h4|
+nH	4ph
+tH	4(
+h4|
+h4|
+nH	4tH	4
+h4|
+nH	4tH	4
+h4|
+nH	4tH	4
+kd.
+kSSk
+kSk
+nH	4ph
+tH	4.
+h4|
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4tH	4
+nH	4ph
+tH	41
+nH	4ph
+tH	4"
+nH	4tH	4
+nH	4tH	4
+h+~
+nH	4tH	4
+h4|
+h+~
+nH	4tH	4
+h4|
+nH	4tH	4
+h'Q
+nH	4tH	4
+nH	4tH	4
+h4|
+h4|
+nH	4tH	4
+h4|
+h4|
+nH	4tH	4
+nH	4ph
+tH	41
+nH	4ph
+tH	41
+nH	4ph
+tH	4"
+nH	4tH	4
+nH	4tH	4
+nH	4tH	4
+nH	4tH	4
+ I!
+mH	4nH	4sH	4tH	4
+mH	4sH	4tH	
+CJ0
+KH$
+aJ0
+tH	4d
+CJ$
+aJ$
+tH	4d
+tH	4
+CJ0
+KH$
+aJ0
+CJ$
+aJ$
+tH	4*
+[Content_Types].xml
+B+$
+pgL
+5v&
+?6N
+^e5
+|6^
+_rels/.rels
+%v/
+[xp
+4b$
+theme/theme/themeManager.xml
+(Eb
+sQ}#
+$j=
+theme/theme/theme1.xml
+YKo
+"GJK
+$eG
+, I
+=!Q
+CXF
+TcKBc
+qY!
+v[`E
+n}}
+@A4
+R$I
+'.Lq
+!bJ
+@	R
+wdd
+m;>
+r,q
+yDQ"Q
+xMD
+FrI
+Z6/H
+bW`
+jzb
+ud9c
+47=
+'^9
+J{rJ
+Q/B)L
+Px)
+lC=h
+W!alf
+AXl:X
+PxzSq]y<u
+n6	m
+V/C
+,\j
+;B=s!
+AL$
+n7V
+xwP
+q5;3
+BU`M
+b!e9#i
+`571
+W	0xn?G
+DA0
+WjK
+m68
+.wB
+theme/theme/_rels/themeManager.xml.rels
+6?$Q
+K(M&$R(.1
+QAs
+[Content_Types].xmlPK
+_rels/.relsPK
+theme/theme/themeManager.xmlPK
+theme/theme/theme1.xmlPK
+theme/theme/_rels/themeManager.xml.relsPK
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<a:clrMap xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+p7(
+(D$
+5t":
+/pO
+Wd|
+/pO
+z70
+{ms
+z70
+!B!
+C&,
+'l;
+	$P
+DELL
+Normal
+jet aquino
+Microsoft Office Word
+Title
+Microsoft Word 97-2003 Document
+MSWordDoc
+Word.Document.8
